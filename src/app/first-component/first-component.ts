@@ -7,8 +7,8 @@ import { Component } from '@angular/core';
   templateUrl: './first-component.html',
 })
 export class FirstComponent {
-  name: string = 'Luiz Paulo';
-  Surname: string = '';
+  name = 'Luiz Paulo';
+  Surname = '';
 
   getName(): string {
     return this.name;
